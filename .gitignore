@@ -1,0 +1,77 @@
+# ==========================================
+# Root .gitignore for FreeLink Fullstack
+# ==========================================
+
+# --- OS Generated Files ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# --- Visual Studio / IDEs ---
+.vs/
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# --- Backend (.NET) ---
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
+**/TestResults/
+*.pdb
+*.dll
+*.exe
+*.cache
+*.log
+*.tmp
+*.user
+**/appsettings.json
+**/appsettings.Development.json
+!**/appsettings.Example.json
+
+# --- Frontend (Node/React) ---
+**/node_modules/
+**/dist/
+**/build/
+**/coverage/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Scripts and Temporary ---
+*.ps1.user
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+**/packages/*
+!**/packages/build/
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# FreeLink specific
+FreeLink/FreeLink/uploads/
+FreeLink/FreeLink/wwwroot/uploads/
